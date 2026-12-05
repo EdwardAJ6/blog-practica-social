@@ -119,6 +119,11 @@ body:has(.entrada:target) #inicio{display:none}
 .sesion{margin-top:5rem; padding-top:3rem; border-top:1px solid var(--border)}
 .boton{display:inline-flex; align-items:center; gap:.5rem; min-height:44px; margin-top:1.5rem; padding:.75rem 1.25rem; border-radius:99px; background:var(--fg); color:var(--bg); font-weight:600; font-size:.9375rem; text-decoration:none; transition:background .2s}
 .boton:hover{background:var(--accent-text)}
+.botones{display:flex; flex-wrap:wrap; gap:.75rem; margin-top:1.5rem}
+.botones .boton{margin-top:0}
+.boton-alt{background:transparent; color:var(--fg); border:1px solid var(--border); transition:border-color .2s, color .2s}
+.boton-alt:hover{background:transparent; border-color:var(--accent); color:var(--accent-text)}
+.boton-alt svg{color:var(--accent)}
 .chips{list-style:none; padding:0; margin:0; display:grid; gap:.75rem; grid-template-columns:repeat(auto-fit,minmax(11rem,1fr))}
 .chips li{display:flex; align-items:center; gap:.6rem; padding:.75rem 1.1rem; border-radius:99px; background:var(--card); border:1px solid var(--border); font-weight:600; font-size:.875rem; line-height:1.3}
 .chips svg{flex:none; color:var(--accent-text)}
@@ -584,10 +589,17 @@ footer{border-top:1px solid var(--border); padding:2rem 0; color:var(--muted); f
         <p class="eyebrow">Entrada 04 · Así fue nuestra sesión 3</p>
         <h1>Transferencias, pagos y códigos QR</h1>
         <p class="lead">Un recorrido por una transacción completa: entender, mover, pagar y proteger.</p>
-        <a class="boton" href="https://uniminuto0-my.sharepoint.com/:f:/r/personal/edwar_alba_uniminuto_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fedwar%5Falba%5Funiminuto%5Fedu%5Fco%2FDocuments%2FPRACTICA%20SOCIAL%20UNIMINUTO%2FEvidencias%20de%20actividades%2F3%20Clase&amp;share=cgr6BXaV8ODiR5tOhBUelRH7EgUDLMTg0TgMEj0YdUcDAJQvGw" target="_blank" rel="noopener">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
-          Ver evidencias de la sesión <span class="sr">(se abre en otra pestaña)</span>
-        </a>
+        <div class="botones">
+          <a class="boton" href="https://uniminuto0-my.sharepoint.com/:f:/r/personal/edwar_alba_uniminuto_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fedwar%5Falba%5Funiminuto%5Fedu%5Fco%2FDocuments%2FPRACTICA%20SOCIAL%20UNIMINUTO%2FEvidencias%20de%20actividades%2F3%20Clase&amp;share=cgr6BXaV8ODiR5tOhBUelRH7EgUDLMTg0TgMEj0YdUcDAJQvGw" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+            Ver evidencias de la sesión <span class="sr">(se abre en otra pestaña)</span>
+          </a>
+          <!-- TODO: cambiar href por el link de YouTube y agregar target="_blank" rel="noopener" -->
+          <a class="boton boton-alt" href="#entrada-4">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg>
+            Ver video en YouTube
+          </a>
+        </div>
       </div>
       <ul class="chips">
         <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>21 de noviembre de 2026</li>
